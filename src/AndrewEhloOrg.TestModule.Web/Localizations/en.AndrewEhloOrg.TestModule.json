@@ -1,0 +1,24 @@
+{
+  "TestModule": {
+    "blades": {
+      "hello-world": {
+        "title": "Hello world blade"
+      }
+    }
+  },
+  "permissions": {
+    "test-module:access": "Open TestModule menu",
+    "test-module:create": "Create TestModule related data",
+    "test-module:read": "View TestModule related data",
+    "test-module:update": "Update TestModule related data",
+    "test-module:delete": "Delete TestModule related data"
+  },
+  "settings": {
+    "TestModule": {
+      "Enabled": {
+        "title": "TestModule Enabled",
+        "description": "TestModule Enabled setting"
+      }
+    }
+  }
+}
